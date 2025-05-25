@@ -40,7 +40,11 @@ All News Clients must implement the BaseNewsClientSettings class and the class n
           v
 +-------------------+
 |  Filter news by   |
-|  keyword          |
+|  keyword (user    |
+|  prompt is read   |
+|  during startup   |
+|  by AI and turned |
+|  into keyword list|
 +-------------------+
           |
           v
