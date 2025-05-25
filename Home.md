@@ -6,63 +6,59 @@ All News Clients must implement the BaseNewsClientSettings class and the class n
 ## Workflow diagram
 
 ```plaintext
-+-------------------+
-| NewsClientSettings|
-| (e.g. JapanTimes) |
-+-------------------+
++---------------------------+
+|   NewsClientSettings      |
+|   (e.g. JapanTimes)       |
++---------------------------+
           |
           v
-+-------------------+
-|  AddHttpClient    |
-|  (Configure       |
-|   HttpClient)     |
-+-------------------+
++---------------------------+
+|   AddHttpClient           |
+|   (Configure HttpClient)  |
++---------------------------+
           |
           v
-+-------------------+
-|  NewsService      |
-|  - LoadAllNews()  |
-|  - GetNews()      |
-+-------------------+
++---------------------------+
+|   NewsService             |
+|   - LoadAllNews()         |
+|   - GetNews()             |
++---------------------------+
           |
           v
-+-------------------+
-|  Fetch RSS/Atom   |
-|  Feed via HTTP    |
-+-------------------+
++---------------------------+
+|   Fetch RSS/Atom Feed     |
+|   via HTTP                |
++---------------------------+
           |
           v
-+-------------------+
-|  SyndicationFeed  |
-|  (Parse XML Feed) |
-+-------------------+
++---------------------------+
+|   SyndicationFeed         |
+|   (Parse XML Feed)        |
++---------------------------+
           |
           v
-+-------------------+
-|  Filter news by   |
-|  keyword (user    |
-|  prompt is read   |
-|  during startup   |
-|  by AI and turned |
-|  into keyword     |
-|  list)            |
-+-------------------+
++---------------------------+
+|   Filter news by keyword  |
+|   (User prompt is read    |
+|   during startup by AI    |
+|   and turned into a       |
+|   keyword list)           |
++---------------------------+
           |
           v
-+-------------------+
-|  Filter news by   |
-|  vectors          |
-+-------------------+
++---------------------------+
+|   Filter news by vectors  |
++---------------------------+
           |
           v
-+-------------------+
-|  Save to Vector   |
-|  Database         |
-+-------------------+
++---------------------------+
+|   Save to Vector Database |
++---------------------------+
           |
           v
-+-------------------+
-|  AI Chat Service  |
-|  (Loads NewsItems |
-|   from Vector DB) |
-+-------------------+
++---------------------------+
+|   AI Chat Service         |
+|   (Loads NewsItems        |
+|   from Vector DB)         |
++---------------------------+
+
