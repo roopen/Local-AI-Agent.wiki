@@ -44,7 +44,8 @@ All News Clients must implement the BaseNewsClientSettings class and the class n
 |  prompt is read   |
 |  during startup   |
 |  by AI and turned |
-|  into keyword list|
+|  into keyword     |
+|  list)            |
 +-------------------+
           |
           v
