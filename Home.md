@@ -1,9 +1,9 @@
-# News Aggregation and AI Chat System
+# News Aggregation
 
 ## Overview
-This system fetches news from RSS/Atom feeds, filters the content, stores relevant news vectors in a database, and provides AI-driven chat services.
+All News Clients must implement the BaseNewsClientSettings class and the class name must end in NewsSettings. This is verified with a test. This is because all news clients are automatically added to Service Collection via reflection.
 
-## Architecture Diagram
+## Workflow diagram
 
 ```plaintext
 +-------------------+
